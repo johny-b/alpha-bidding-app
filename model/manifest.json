@@ -1,0 +1,49 @@
+{
+ "format": 2,
+ "networks": "model/networks.json",
+ "total_bytes": 26632131,
+ "files": [
+  {
+   "path": "vendor/ort/ort-wasm-simd-threaded.wasm",
+   "bytes": 14848852,
+   "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d",
+   "what": "runtime (ONNX Runtime Web, WebAssembly)"
+  },
+  {
+   "path": "vendor/ort/ort-wasm-simd-threaded.mjs",
+   "bytes": 24738,
+   "sha256": "30ed0b5cd1182ede931fea448afb567d4dc705ec957af09f108a2be5f770dac3",
+   "what": "runtime loader"
+  },
+  {
+   "path": "model/model.json",
+   "bytes": 773,
+   "sha256": "57183cf606fc083c10daf7baee974e59a6d134db6bde4361c1dc4a84b31d7954",
+   "what": "shared network metadata"
+  },
+  {
+   "path": "model/encoder.onnx",
+   "bytes": 452422,
+   "sha256": "2be9526e83795ce6c88df3b9eaa6571ea7e3d4c8749574e54cd18742a66ea3e8",
+   "what": "hand encoder"
+  },
+  {
+   "path": "model/trick.onnx",
+   "bytes": 5273428,
+   "sha256": "d45d0a248623cb71275d1e0c9a44e905906c946584530bf9890e61a9cc9236a7",
+   "what": "trick network"
+  },
+  {
+   "path": "model/contract.onnx",
+   "bytes": 5995378,
+   "sha256": "5eb341b9eeeb39959b5b73b3c7a7c191b12d2caa48928344222ab9f87d69e21e",
+   "what": "contract estimate network"
+  },
+  {
+   "path": "model/value_table.bin",
+   "bytes": 36540,
+   "sha256": "9a650e2e3638b296cd2c570ebd8aa72441e6409c33329a5440c32295c2b29452",
+   "what": "score table"
+  }
+ ]
+}

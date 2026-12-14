@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title></title>
+<link rel="stylesheet" href="css/app.css">
+<script src="js/config.js"></script>
+</head>
+<body>
+<header class="top">
+  <h1 id="site-title"></h1>
+  <div id="site-tagline" class="tagline"></div>
+  <div id="meta" class="meta"></div>
+</header>
+
+<section id="loading" class="card" role="status" aria-live="polite">
+  <div class="ld-head"><b id="ld-title">Loading the network…</b><span id="ld-count" class="ld-count"></span></div>
+  <div id="ld-bar" class="ld-bar busy" role="progressbar" aria-label="Network download" aria-valuemin="0" aria-valuemax="100"><div class="ld-fill"></div></div>
+  <div class="ld-sub"><span id="ld-state">connecting…</span></div>
+  <div id="ld-note" class="ld-note">You can already enter hands and press Bid: the auction starts as soon as the network is ready.</div>
+  <div id="ld-error" class="ld-error" hidden><span id="ld-errmsg"></span> <button type="button" id="ld-retry" class="primary">Try again</button></div>
+</section>
+
+<section class="card input-card">
+  <form id="deal-form" autocomplete="off">
+    <div class="fields">
+      <label><span>North <span class="hint">(dealer)</span></span>
+        <input id="in-n" name="n" spellcheck="false" placeholder="AKQ4.J93.T72.865  or a PBN deal  N:… … … …">
+      </label>
+      <label><span>South</span>
+        <input id="in-s" name="s" spellcheck="false" placeholder="95.AK82.KQ4.AJ32">
+      </label>
+    </div>
+    <div class="controls">
+      <button type="submit" class="primary" id="btn-bid">Bid</button>
+      <button type="button" id="btn-random">Random deal</button>
+      <button type="button" id="btn-swap" title="Swap the two hands, so the other one is the dealer's">Swap hands</button>
+      <div class="mode" role="radiogroup" aria-label="Mode">
+        <button type="button" class="mode-btn" data-mode="plain" role="radio"></button>
+        <button type="button" class="mode-btn" data-mode="search" role="radio"></button>
+      </div>
+      <label class="k-select" id="k-wrap" hidden>partner hands per decision
+        <select id="k-select"><option>32</option><option>64</option><option>128</option><option>256</option></select>
+      </label>
+      <button type="button" id="btn-link" title="Copy a link to this deal, network and mode">Copy link</button>
+    </div>
+    <div id="net-row" class="net-row" hidden>
+      <span id="net-title" class="net-title">Network</span>
+      <div id="net-switch" class="mode net-switch" role="radiogroup" aria-label="Network"></div>
+      <div id="net-about" class="net-about"></div>
+    </div>
+    <div class="help">Spades first, suits separated by dots: <code>AKQ4.J93.T72.865</code>. A void is empty or
+      <code>-</code>; <code>10</code> = <code>T</code>; lower case is fine. A full PBN deal (<code>N:… … … …</code> or a
+      <code>[Deal "…"]</code> tag) pasted into North uses its N and S hands.</div>
+  </form>
+  <div id="error" class="error" hidden></div>
+</section>
+
+<main class="grid">
+  <section class="card hands-card">
+    <h2>Hands</h2>
+    <div id="hands"></div>
+  </section>
+  <section class="card auction-card">
+    <h2>Auction <span id="mode-label" class="tag"></span></h2>
+    <div id="progress" class="progress" hidden><div class="bar"><div class="fill"></div></div><span class="label"></span></div>
+    <div id="auction"><p class="muted">Enter two hands and press Bid, or try a random deal.</p></div>
+    <div id="plain-compare" class="compare" hidden></div>
+    <div id="net-compare"></div>
+    <div id="estimate"></div>
+  </section>
+  <section class="card detail-card">
+    <h2>Decision</h2>
+    <div id="detail"><p class="muted">Click a call in the auction to see the network's alternatives and what the
+      call shows.</p></div>
+  </section>
+</main>
+<footer class="foot">Two partners, opponents silent, nobody vulnerable. North is the dealer. Final contract declared by
+  the player who first bid its strain. Everything runs in your browser. <span id="foot-links" hidden></span></footer>
+<script src="js/branding.js"></script>
+<script type="module" src="js/app.js"></script>
+</body>
+</html>

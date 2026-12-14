@@ -1,0 +1,18 @@
+{
+ "parameters": {
+  "policy": 4800292
+ },
+ "sha256": {
+  "policy_weights": "ce8b0940171d230565fd1611022e4371b0583453769db8cc89eb1cbefe167f41",
+  "encoder_weights": "d24dfdd4c05f13c600f467ed2a092f479e4a83276929d613bb988dba042286dd"
+ },
+ "onnx_checks": {
+  "policy_logits_max_abs": 3.719329833984375e-05,
+  "policy_prob_max_abs": 1.3232231140136719e-05,
+  "policy_argmax_agree": 1.0,
+  "policy_batch1_logits_max_abs": 1.9073486328125e-05
+ },
+ "files": {
+  "policy.onnx": 19246987
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "parameters": {
+  "encoder": 112256,
+  "trick": 1317893,
+  "contract": 1496774
+ },
+ "embedding_dim": 128,
+ "n_actions": 36,
+ "pad_token": 36,
+ "value_table": {
+  "shape": [
+   7,
+   5,
+   261
+  ],
+  "step": 0.05000000074505806,
+  "grid_size": 261
+ },
+ "sha256": {
+  "encoder_weights": "d24dfdd4c05f13c600f467ed2a092f479e4a83276929d613bb988dba042286dd",
+  "contract_weights": "9e4ed15958f001340ece1c3cb9e25eafee0e05b2f187eb6928f8c9b6c6695cb3"
+ },
+ "onnx_checks": {
+  "encoder_max_abs": 8.702278137207031e-06,
+  "trick_max_abs": 0.000244140625,
+  "contract_pmf_max_abs": 6.556510925292969e-06,
+  "contract_ev_max_abs_points": 0.01023283415440801
+ },
+ "files": {
+  "encoder.onnx": 452422,
+  "trick.onnx": 5273428,
+  "contract.onnx": 5995378,
+  "value_table.bin": 36540
+ }
+}

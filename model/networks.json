@@ -1,0 +1,67 @@
+{
+ "format": 1,
+ "default": "natural",
+ "about": "Both networks have the same size and were trained by self-play for 1,000,000 steps. 'Natural start' first imitated a simple rule-based natural bidder; 'Polish Club start' first imitated a Polish Club bot.",
+ "networks": [
+  {
+   "id": "natural",
+   "label": "Natural start",
+   "description": "First imitated a simple rule-based natural bidder, then trained by self-play for 1,000,000 steps.",
+   "model": "model/natural/",
+   "bank": "bank/natural/",
+   "n_deals": 16777216,
+   "download_bytes": 19253327,
+   "files": [
+    {
+     "path": "model/natural/model.json",
+     "bytes": 481,
+     "sha256": "162cdfcd3af2d318b209ad90112c592267d90ad1dac5e58325b1bb85399c3f37",
+     "what": "network metadata"
+    },
+    {
+     "path": "model/natural/policy.onnx",
+     "bytes": 19246987,
+     "sha256": "8c7680c2277e9b3518d13b8448b62e18b2641022d74ce46946bfeca85bcb0c54",
+     "what": "bidding network"
+    },
+    {
+     "path": "bank/natural/bank.json",
+     "bytes": 5859,
+     "sha256": "f4270e560c0d9c32246f1ca53cc9cfb86038ff60ec400a6d9645e291032b3cf6",
+     "what": "example-deal bank header (the bank itself is fetched on demand)",
+     "optional": true
+    }
+   ]
+  },
+  {
+   "id": "polish-club",
+   "label": "Polish Club start",
+   "description": "First imitated a Polish Club bot, then trained by self-play for 1,000,000 steps.",
+   "model": "model/polish-club/",
+   "bank": "bank/polish-club/",
+   "n_deals": 16777216,
+   "download_bytes": 19251830,
+   "files": [
+    {
+     "path": "model/polish-club/model.json",
+     "bytes": 483,
+     "sha256": "c220cbbec50f1a2c5e2cd6bee19f415f082ede01bc066ead685d9bc0293d22ba",
+     "what": "network metadata"
+    },
+    {
+     "path": "model/polish-club/policy.onnx",
+     "bytes": 19246987,
+     "sha256": "509a770a48af92724a6fee491baec6d52e33df968c25b74d58295184c383538a",
+     "what": "bidding network"
+    },
+    {
+     "path": "bank/polish-club/bank.json",
+     "bytes": 4360,
+     "sha256": "dd7bd1719c90b2adabf7c256ec1b75b3eaa2600b13d58cbf63c0039fe854a694",
+     "what": "example-deal bank header (the bank itself is fetched on demand)",
+     "optional": true
+    }
+   ]
+  }
+ ]
+}
