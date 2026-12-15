@@ -14,5 +14,5 @@ window.SITE_CONFIG = {
   },
   authorName: "", // e.g. "Jane Doe"
   authorUrl: "", // e.g. "https://example.org" (used only together with authorName)
-  sourceUrl: "", // e.g. "https://github.com/…" (adds a "Source code" link)
+  sourceUrl: "https://github.com/johny-b/alpha-bidding-minimal", // adds a "Source code" link
 };
